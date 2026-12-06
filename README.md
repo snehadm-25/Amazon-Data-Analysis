@@ -1,4 +1,4 @@
-# Amazon Product Data Analysis
+# Amazon Sales Analysis
 
 Exploratory data analysis (EDA) of an Amazon India product-listings dataset using Python and Pandas. The notebook walks through understanding, cleaning and analysing the data, with a short written interpretation after each graph.
 
